@@ -1,10 +1,6 @@
 # Production-Grade RAG Pipeline
 
-[![CI](https://github.com/vhariprasad567-tech/production-grade-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/vhariprasad567-tech/production-grade-rag/actions/workflows/ci.yml)
 
-[![Evaluate](https://github.com/vhariprasad567-tech/production-grade-rag/actions/workflows/evaluate.yml/badge.svg)](https://github.com/vhariprasad567-tech/production-grade-rag/actions/workflows/evaluate.yml)
-
-[![Docker](https://github.com/vhariprasad567-tech/production-grade-rag/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/vhariprasad567-tech/production-grade-rag/actions/workflows/docker-publish.yml)
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 
